@@ -1,0 +1,112 @@
+{
+  "register": "https://www.yes2win.com/Signup/UA7WZLV6N",
+  "social": {
+    "telegram": "https://t.me/Yes2winYes",
+    "whatsapp": "https://wa.me/60123456789",
+    "facebook": "https://example.com/facebook",
+    "instagram": "https://www.instagram.com/yes2winofficial?igsh=MWgyeXoxd2Q5bzU0Ng==",
+    "youtube": "https://example.com/youtube"
+  },
+  "games": [
+    { 
+      "id": 1, 
+      "image": "/images/games/IMG_5740.webp", 
+      "image_en": "/images/games/IMG_5754.webp",
+      "image_ms": "/images/games/IMG_5766.webp",
+      "url": "https://i.mij.rip/2026/01/07/ce35ffdf98143810b317e461b003d28b.jpeg", 
+      "title": "NEW 4D投注教程" 
+    },
+    { 
+      "id": 2, 
+      "image": "/images/games/IMG_5741.webp", 
+      "image_en": "/images/games/IMG_5755.webp",
+      "image_ms": "/images/games/IMG_5767.webp",
+      "url": "https://i.mij.rip/2026/01/07/e3fdc45c4e23bdafea59971e1eddf1a9.jpeg", 
+      "title": "新币快速进分教学" 
+    },
+    { 
+      "id": 3, 
+      "image": "/images/games/IMG_5742.webp", 
+      "image_en": "/images/games/IMG_5756.webp",
+      "image_ms": "/images/games/IMG_5768.webp",
+      "url": "https://i.mij.rip/2026/01/07/69ffd39b4cc623533d40dd32b0e1de4c.jpeg", 
+      "title": "USDT TRC20/ERC20快速充值教学" 
+    },
+    { 
+      "id": 4, 
+      "image": "/images/games/IMG_5743.webp", 
+      "image_en": "/images/games/IMG_5757.webp",
+      "image_ms": "/images/games/IMG_5769.webp",
+      "url": "https://i.mij.rip/2026/01/07/c8ad3d6d6a7cd4c8e1e2058c8c317c0f.jpeg", 
+      "title": "快速进分教学" 
+    },
+    { 
+      "id": 5, 
+      "image": "/images/games/IMG_5744.webp", 
+      "image_en": "/images/games/IMG_5758.webp",
+      "image_ms": "/images/games/IMG_5770.webp",
+      "url": "https://i.mij.rip/2026/01/07/74ddd4219d5e5a888c4672fccaec35d6.jpeg", 
+      "title": "提款教学" 
+    },
+    { 
+      "id": 6, 
+      "image": "/images/games/IMG_5745.webp", 
+      "image_en": "/images/games/IMG_5759.webp",
+      "image_ms": "/images/games/IMG_5771.webp",
+      "url": "https://i.mij.rip/2026/01/07/70032d55a62c000ea228f1b9e691d1cb.jpeg", 
+      "title": "玩家转分给玩家流程教学" 
+    },
+    { 
+      "id": 7, 
+      "image": "/images/games/IMG_5746.webp", 
+      "image_en": "/images/games/IMG_5760.webp",
+      "image_ms": "/images/games/IMG_5772.webp",
+      "url": "https://i.mij.rip/2026/01/07/dcca3f7355036f6b2719cb035d0d02b7.jpeg", 
+      "title": "快速进分教学电子钱包" 
+    },
+    { 
+      "id": 8, 
+      "image": "/images/games/IMG_5747.webp", 
+      "image_en": "/images/games/IMG_5761.webp",
+      "image_ms": "/images/games/IMG_5773.webp",
+      "url": "https://i.mij.rip/2026/01/07/3564672b950598b4432018c1ad3c990f.jpeg", 
+      "title": "TNG RELOAD PIN充值教学" 
+    },
+    { 
+      "id": 9, 
+      "image": "/images/games/IMG_5748.webp", 
+      "image_en": "/images/games/IMG_5762.webp",
+      "image_ms": "/images/games/IMG_5774.webp",
+      "url": "https://i.mij.rip/2026/01/07/a715f33d09606bd023bfb7b2f4732254.jpeg", 
+      "title": "IDR充值教程" 
+    },
+    { 
+      "id": 10, 
+      "image": "/images/games/IMG_5749.webp", 
+      "image_en": "/images/games/IMG_5763.webp",
+      "image_ms": "/images/games/IMG_5775.webp",
+      "url": "https://i.mij.rip/2026/01/07/b6a182bc40829611eada5eb9afd58611.jpeg", 
+      "title": "VND充值教程" 
+    },
+    { 
+      "id": 11, 
+      "image": "/images/games/IMG_5750.webp", 
+      "image_en": "/images/games/IMG_5764.webp",
+      "image_ms": "/images/games/IMG_5776.webp",
+      "url": "https://i.mij.rip/2026/01/07/1fc137ecd4dc98a79d54ae51b81bd22e.jpeg", 
+      "title": "快速进分教学DuitNow" 
+    },
+    { 
+      "id": 12, 
+      "image": "/images/games/IMG_5751.webp", 
+      "image_en": "/images/games/IMG_5765.webp",
+      "image_ms": "/images/games/IMG_5777.webp",
+      "url": "https://i.mij.rip/2026/01/07/5be24b466cf0cd9911c31b02f79d4e90.jpeg", 
+      "title": "实名认证教学" 
+    }
+  ],
+  "contact": {
+    "email": "support@example.com",
+    "phone": "+60 12-345 6789"
+  }
+}

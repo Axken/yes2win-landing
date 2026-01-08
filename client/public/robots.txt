@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yes2win.group/sitemap.xml
